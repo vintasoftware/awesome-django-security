@@ -103,6 +103,7 @@ Table of Contents
 
 ## Tools
 
+* [Mockatoo](https://mockatoo.globalunderdog.com/docs/django): Free hosted mock OAuth provider with a django-allauth guide and Playwright tests for exercising real OAuth and OIDC sign-in, consent denial, and failure modes.
 * [Django Trawler](https://bitbucket.org/onelson/django-trawler/src/default/): This app is used to send out phishing emails and collect data on which recipients acted on them
 * [DJ Checkup](https://djcheckup.com/): basic automated security checkup for Django websites
 * [SSL Checker](https://www.sslshopper.com/ssl-checker.html): diagnose problems with your SSL certificate installation
